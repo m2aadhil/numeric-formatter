@@ -227,8 +227,9 @@ Optionally, add a `selftest` subcommand that checks the bump function against fi
 - **Repository:** `numeric-formatter`
 - **Workflow filename:** `release.yml` (filename only, not `.github/workflows/…`)
 - **Environment:** leave empty
+- **Allowed actions:** tick **`npm publish`** (direct publish). Since 2026-09-03 new trusted-publisher configs allow only `npm stage publish` by default, and the workflow runs `npm publish` — without this tick the first publish fails. `npm dist-tag` is not needed.
 
-Save. Then, recommended: under **Publishing access**, choose "Require two-factor authentication and disallow tokens".
+Save. Then, recommended: under **Publishing access**, choose "Require two-factor authentication and disallow tokens" — trusted publishing is not a token, so the workflow still publishes.
 
 **Optional:** create a baseline tag so the version computation and generated release notes have a clean starting point:
 ```
