@@ -49,7 +49,7 @@ import { NumericFormatterModule } from 'numeric-formatter';
 Changelog
 -------------
 
-**Unreleased**
+**1.2.5**
 
 - Fixed paste/drop validation: `0x10`, `.5`, `5.`, `+5`, `1e4` and similar values are now rejected; thousands grouping is only stripped when it is valid (`1,234,567` is accepted, `12,34` is rejected); the combined value is checked against `maxNumLength`, `maxDecimals`, `maxValue` and `minValue`; full-width digits are normalised;
 - Fixed IME and soft-keyboard input: `Process`, `Unidentified`, `Dead`, keyCode 229 and empty keys are no longer blocked, and an `input`/`beforeinput` validation net covers composition, autofill and dictation (invalid values are reverted to the previous value);
